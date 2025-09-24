@@ -1,0 +1,19 @@
+/* Styles for LinkedIn Touch Highlighter */
+
+.le-touched {
+  outline: 2px solid #0a66c2 !important; /* LinkedIn blue */
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.le-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 6px;
+  font-size: 12px;
+  line-height: 1;
+  color: #ffffff;
+  background-color: #0a66c2; /* LinkedIn blue */
+  border-radius: 999px;
+  vertical-align: middle;
+} 
